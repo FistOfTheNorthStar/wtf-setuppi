@@ -1,0 +1,10 @@
+# Dependabot version updates.
+# The repo is shell-only today, so the only ecosystem worth watching is
+# GitHub Actions: this starts opening PRs once a workflow is added under
+# .github/workflows/.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
